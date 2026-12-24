@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "gallbladder.glb",
-    "bytes": 3838836,
-    "sha256": "efbfed0d88922608b8da3ea9130969887070c45ef216960294401d4235436aab"
+    "bytes": 704884,
+    "sha256": "46fdb04cff56597c4f11987fa432c5980cd45f1fb872dff937ef6f4eb4151776"
   },
   "structures": [
     {
